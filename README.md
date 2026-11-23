@@ -40,19 +40,19 @@
 
 主页以清晰的卡片列表展示平台已发布的各类开放接口，方便开发者快速浏览与检索所需能力。
 
-![鱼皮 API 开放平台主页与开放接口浏览列表](https://yupi-picture-1256524210.cos.ap-shanghai.myqcloud.com/1/1673399530597-2748898e-9f88-4329-85fc-f7bcdba3ae8a.png)
+![鱼皮 API 开放平台主页与开放接口浏览列表](./doc/images/img-01.png)
 
 接口管理页面依托 Ant Design 高级组件构建，支持管理员一站式新增、编辑、发布、下线接口以及查看调用统计图表。
 
-![鱼皮 API 开放平台后台接口管理页面](https://yupi-picture-1256524210.cos.ap-shanghai.myqcloud.com/1/1673399741446-9627305d-cd5e-4dbf-b51a-fc249d2206db.png)
+![鱼皮 API 开放平台后台接口管理页面](./doc/images/img-02.png)
 
 在线调试页面允许开发者直接在浏览器中填写请求参数并实时验证返回结果，大幅降低接入前期的试错成本。
 
-![鱼皮 API 开放平台开发者在线接口调试页面](https://yupi-picture-1256524210.cos.ap-shanghai.myqcloud.com/1/1673399936177-ae0942ec-f0cc-4481-b101-b109e849b3be.png)
+![鱼皮 API 开放平台开发者在线接口调试页面](./doc/images/img-03.png)
 
 开发者在本地项目中引入自研的 `yuapi-client-sdk` 并配置密钥后，只需一行简洁代码即可自动完成签名组装与远程接口调用。
 
-![使用自研 Spring Boot Starter 客户端 SDK 一行代码调用 API 接口](https://yupi-picture-1256524210.cos.ap-shanghai.myqcloud.com/1/1673400021340-08220e8e-3aaf-4ca6-bdd6-c7165402151e.png)
+![使用自研 Spring Boot Starter 客户端 SDK 一行代码调用 API 接口](./doc/images/img-04.png)
 
 ---
 
@@ -60,11 +60,11 @@
 
 很多开发者在校期间或初入职场时接触的大多是单体管理系统和商城项目，面试时很难拉开区分度。API 开放平台通常是中大型互联网企业才会建设的核心基础设施，不仅市面上系统性的教程与深度文章极度稀缺，而且天然涵盖了多子系统协作的经典分布式难题。
 
-![市面上开放平台实战教程稀缺的检索现状对比](https://yupi-picture-1256524210.cos.ap-shanghai.myqcloud.com/1/1673320096281-17d8c09b-93c2-456c-b805-dace09605e7e.png)
+![市面上开放平台实战教程稀缺的检索现状对比](./doc/images/img-05.png)
 
 本项目打破了单一后端服务的局限，通过平台主后端、模拟接口服务、微服务 API 网关、公共契约模块与客户端 SDK 之间的协同联动，带你透彻掌握 API 签名认证、微服务网关统一鉴权与计费、Dubbo RPC 远程调用以及分布式服务治理等大厂必考能力。
 
-![鱼皮 API 开放平台多子系统分布式架构协作示意图](https://yupi-picture-1256524210.cos.ap-shanghai.myqcloud.com/1/1673400300009-9d6c7262-d1e8-4484-8386-e1971a423b56.png)
+![鱼皮 API 开放平台多子系统分布式架构协作示意图](./doc/images/img-06.png)
 
 ### 本项目适合哪些同学
 
@@ -109,11 +109,11 @@
 
 这套分布式实战项目已经帮助大量同学充实了简历核心亮点，顺利通过面试并拿到心仪 Offer。
 
-![鱼皮 API 开放平台学员成功拿到 Offer 反馈截图一](https://yupi-picture-1256524210.cos.ap-shanghai.myqcloud.com/1/image-20230303094640912.png)
+![鱼皮 API 开放平台学员成功拿到 Offer 反馈截图一](./doc/images/img-07.png)
 
-![鱼皮 API 开放平台学员成功拿到 Offer 反馈截图二](https://yupi-picture-1256524210.cos.ap-shanghai.myqcloud.com/1/image-20230303094502786.png)
+![鱼皮 API 开放平台学员成功拿到 Offer 反馈截图二](./doc/images/img-08.png)
 
-![鱼皮 API 开放平台学员成功拿到 Offer 反馈截图三](https://yupi-picture-1256524210.cos.ap-shanghai.myqcloud.com/1/781677764412_.pic.jpg)
+![鱼皮 API 开放平台学员成功拿到 Offer 反馈截图三](./doc/images/img-09.jpg)
 
 ---
 
